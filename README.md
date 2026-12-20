@@ -30,10 +30,8 @@ Most AI agencies pitch "AI-powered" and ship generic work. I want an agency that
 
 **What you'll find in my repositories**
 
-| | |
-|---|---|
-| **Client work** | Case studies, campaign systems, automation scripts. Shared with permission or anonymised. |
-| **Building in public** | Shinsei Crates tooling, experiments, and monthly logs of what worked and what didn't. |
+- **Client work:** case studies, campaign systems, automation scripts. Shared with permission or anonymised.
+- **Building in public:** Shinsei Crates tooling, experiments, and monthly logs of what worked and what didn't.
 
 ---
 
